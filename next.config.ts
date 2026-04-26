@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const config: NextConfig = {
+  output: "export",
+  basePath: "/ai-bfast",
+  trailingSlash: true,
+  images: { unoptimized: true },
   reactStrictMode: true,
 };
 
